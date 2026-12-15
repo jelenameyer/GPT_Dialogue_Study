@@ -13,7 +13,7 @@ pattern as step 1).
 
 Usage:
   export OPENROUTER_API_KEY=sk-or-...
-  python 02_api_call_strategy_consolidation.py
+  python 02_api_call_strategy_summarization.py
 """
 from __future__ import annotations
 

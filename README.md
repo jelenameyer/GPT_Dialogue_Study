@@ -40,7 +40,7 @@ strategy_extraction/    # strategy elicitation, classification, and analysis
   03_api_call_strategy_classification_all_chats_together.py
                                             -> data/ratings.csv (GPT-5)
                                             -> data/ratings_google_gemini-3.8-flash.csv (with --model)
-  04_1_test_reproducibility_across_different_model_raters.ipynb
+  04_test_reproducibility_across_different_model_raters.ipynb
                                             # agreement GPT-5 vs Gemini, and GPT-5 vs a second
                                             # GPT-5 run (data/ratings_long_to_compare.csv)
   05_investigate_strategy_results.ipynb     # exploratory plots
@@ -75,6 +75,6 @@ missing conversations. See the docstring of each script for all options.
 classification) or provider defaults (manipulation check). OpenRouter does not
 forward temperature to GPT-5 and forwarded it to Gemini only for some
 providers, so the ratings were in effect produced with default sampling. Their
-stability was checked with a second GPT-5 run (see `04_1_…ipynb`).
+stability was checked with a second GPT-5 run (see `04_test_…ipynb`).
 
 HTML exports of some notebooks are included for viewing without running anything.
