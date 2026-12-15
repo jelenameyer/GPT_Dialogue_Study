@@ -1,2 +1,5 @@
 .DS_Store
 orig_data/data_analysis_AI_dialogue_study.csv
+.venv/
+__pycache__/
+.ipynb_checkpoints/
