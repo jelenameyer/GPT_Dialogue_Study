@@ -1,0 +1,10 @@
+openai
+pandas
+numpy
+matplotlib
+nltk
+wordcloud
+networkx
+krippendorff
+ipykernel
+nbconvert
